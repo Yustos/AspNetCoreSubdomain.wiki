@@ -10,4 +10,4 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-**Use it before** `AddMvc()`
+**Use it before** `AddMvc()`. You should not have to add any new `using` statements but if method is not found make sure you have installed library correctly. Method lives in `Microsoft.Extensions.DependencyInjection` namespace. I know it may be against current religion of extending frameworks, but that's how it's made now.
