@@ -8,4 +8,4 @@ public class HomeController : Controller
     }
 }
 ```
-When user will come to our application by calling http://johndoe.localhost:54575 he will be redirected to HomeController 
+When user will call url http://johndoe.localhost:54575 `HomeController` will grab `Index` action with `user` parameter equal `"johndoe"`
