@@ -18,4 +18,4 @@ public void Configure(IApplicationBuilder app)
 }
 ```
 Pretty simple right? Let's explain line by line what's happening.
-First we define our hostnames. `MapSubdomainRoute` takes those hostnames as first parameter. Second parameter is template four subdomain. Third parameter is virtual path template, last is default values. <br />
+First we define our hostnames. `MapSubdomainRoute` takes those hostnames as first parameter. Second parameter is template for subdomain. Third parameter is virtual path template, last is default values. <br />
