@@ -1,4 +1,4 @@
-Linrary is depended on .NET Standard 2.0, based on [.NET Standard documentation](https://docs.microsoft.com/en-us/dotnet/standard/net-standard) it should work with frameworks versions below
+Library is depended on .NET Standard 2.0, based on [.NET Standard documentation](https://docs.microsoft.com/en-us/dotnet/standard/net-standard) it should work with frameworks versions below
 
 | Framework  | Version  |
 |---|---|
