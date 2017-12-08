@@ -8,4 +8,4 @@ public class HomeController : Controller
     }
 }
 ```
-When user will call url http://contoso.localhost:54575 `HomeController` will grab `Index` action with `user` parameter equal `"contoso"`
+When user will call url http://contoso.localhost:54575 `HomeController` will grab `Index` action with `tenant` parameter equal `"contoso"`
