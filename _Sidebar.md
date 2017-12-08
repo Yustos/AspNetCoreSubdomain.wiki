@@ -3,3 +3,4 @@
 3. [Getting started](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Getting-started)
 4. [Multitenancy in subdomain](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Multitenancy-in-subdomain)
 5. [Catching subdomain value in controller](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Catching-subdomain-value-in-controller)
+6. [Getting subdomain value from route values](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Getting-subdomain-value-from-route-values)
