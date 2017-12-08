@@ -15,4 +15,4 @@
 ## Html generators
 ### Html helpers
 [Html.ActionLink](Html.BeginForm) <br />
-[https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Html.BeginForm](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Html.BeginForm)
+[Html.BeginForm](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Html.BeginForm)
