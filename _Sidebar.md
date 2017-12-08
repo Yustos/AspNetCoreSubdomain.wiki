@@ -1,6 +1,15 @@
-1. [Home](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki)
-2. [Compatibility](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Compatibility)
-3. [Getting started](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Getting-started)
-4. [Multitenancy in subdomain](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Multitenancy-in-subdomain)
-5. [Catching subdomain value in controller](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Catching-subdomain-value-in-controller)
-6. [Getting subdomain value from route values](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Getting-subdomain-value-from-route-values)
+# Table of Contents
+
+## Overview
+[Home](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki)<br />
+[Compatibility](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Compatibility)
+
+## Setup
+[Getting started](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Getting-started)<br />
+[Multitenancy in subdomain](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Multitenancy-in-subdomain)
+
+## Getting values from
+[Controller parameter](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Catching-subdomain-value-in-controller) <br />
+[Route values](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Getting-subdomain-value-from-route-values)
+
+## Working with html generators
