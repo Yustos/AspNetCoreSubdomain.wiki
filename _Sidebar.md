@@ -17,5 +17,5 @@
 [Html.ActionLink](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Html.ActionLink) <br />
 [Html.BeginForm](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Html.BeginForm)
 ### Tag helpers
-[Anchor tag helper](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Anchor-tag-helper)
+[Anchor tag helper](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Anchor-tag-helper) <br />
 [Form tag helper](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Form-tag-helper)
