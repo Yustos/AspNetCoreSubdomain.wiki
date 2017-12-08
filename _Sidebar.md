@@ -18,3 +18,4 @@
 [Html.BeginForm](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Html.BeginForm)
 ### Tag helpers
 [Anchor tag helper](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Anchor-tag-helper)
+[Form tag helper](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Form-tag-helper)
