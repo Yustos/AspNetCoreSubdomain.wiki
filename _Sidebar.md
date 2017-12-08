@@ -1,5 +1,5 @@
 1. [Home](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki)
 2. [Compatibility](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Compatibility)
 3. [Getting started](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Getting-started)
-4. [First subdomain route](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/First-subdomain-route)
+4. [Multitenancy in subdomain](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/First-subdomain-route)
 5. [Catching subdomain value in controller](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Catching-subdomain-value-in-controller)
