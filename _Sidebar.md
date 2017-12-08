@@ -16,3 +16,4 @@
 ### Html helpers
 [Html.ActionLink](Html.BeginForm) <br />
 [Html.BeginForm](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Html.BeginForm)
+### Tag helpers
