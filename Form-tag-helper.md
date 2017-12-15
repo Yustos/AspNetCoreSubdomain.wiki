@@ -1,6 +1,6 @@
 Rendering form tag is also easy and does not require any extra work.
 
-```csharp
+```html
 <form asp-controller="Home" asp-action="Index" asp-route-tenant="mycompany"></form>
 ```
 
