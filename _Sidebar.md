@@ -19,3 +19,6 @@
 ### Tag helpers
 [Anchor tag helper](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Anchor-tag-helper) <br />
 [Form tag helper](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Form-tag-helper)
+
+## Debugging
+[Debugging subdomains locally](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Debugging-subdomains-locally)
