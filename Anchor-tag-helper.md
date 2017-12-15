@@ -1,6 +1,6 @@
 Rendering anchor tag is easy and does not require any extra work.
 
-```csharp
+```html
 <a asp-controller="Home" asp-action="Index" asp-route-tenant="mycompany">Home index</a>
 ```
 
