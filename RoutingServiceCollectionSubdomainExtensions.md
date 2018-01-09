@@ -4,16 +4,18 @@
 Contains methods injecting subdomain dependencies into IServiceCollection
 
 ## Methods
+
+### Methods handling routes with parameter in subdomain
 |   Name|   Description|
 |---|---|
-|   AddSubdomains()|   Injects subdomain dependencies into IServiceCollection|
+|  MapSubdomainRoute(routeBuilder, hostnames, name, subdomain, template)| |
 
+### Methods handling routes expecting only virtual path
+|   Name|   Description|
+|---|---|
+|  MapRoute(routeBuilder, hostnames, name, template)| |
 ## Usage
-If you keep your services configuration in `Startup.cs` this should land in `ConfigureServices` method before `AddMvc`.
+
 ```csharp
-public void ConfigureServices(IServiceCollection services)
-{
-    services.AddSubdomains();
-    services.AddMvc();
-}
+
 ```
