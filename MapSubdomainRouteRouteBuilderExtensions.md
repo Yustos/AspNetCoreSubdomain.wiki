@@ -8,7 +8,21 @@ Contains subdomain extension methods for IRouteBuilder interface.
 ### Methods handling routes with parameter in subdomain
 |   Name|   Description|
 |---|---|
-|  MapSubdomainRoute(routeBuilder, hostnames, name, subdomain, template)| |
+|  MapSubdomainRoute(hostnames, name, subdomain, template)| |
+|  MapSubdomainRoute(hostnames, name, subdomain, template, defaults)| |
+|  MapSubdomainRoute(hostnames, name, subdomain, template, defaults, object constraints)| |
+|  MapSubdomainRoute(hostnames, name, subdomain, template, defaults, object constraints, object dataTokens)| |
+
+## Parameters
+|   Name| Type|  Description|
+|---|---|---|
+|  hostnames| string[]|Hostnames which should be recognized by application.|
+|name|string|The name of the route.|
+|subdomain|string|The subdomain pattern of the route.|
+|template|string|The URL pattern of the route.|
+|defaults|object|An object that contains default values for route parameters. The object's properties represent the names and values of the default values.|
+|constraints|object|An object that contains constraints for the route. The object's properties represent the names and values of the constraints.|
+|dataTokens|object|An object that contains data tokens for the route. The object's properties represent the names and values of the data tokens.|
 
 ### Methods handling routes expecting only virtual path
 |   Name|   Description|
