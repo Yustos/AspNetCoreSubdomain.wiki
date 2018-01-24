@@ -13,7 +13,16 @@ Contains subdomain extension methods for IRouteBuilder interface.
 |  MapSubdomainRoute(hostnames, name, subdomain, template, defaults, object constraints)| |
 |  MapSubdomainRoute(hostnames, name, subdomain, template, defaults, object constraints, object dataTokens)| |
 
-## Parameters
+### Methods handling routes expecting only virtual path
+|   Name|   Description|
+|---|---|
+|  MapSubdomainRoute(hostnames, name, template)| |
+|  MapSubdomainRoute(hostnames, name, template, defaults)| |
+|  MapSubdomainRoute(hostnames, name, template, defaults, object constraints)| |
+|  MapSubdomainRoute(hostnames, name, template, defaults, object constraints, object dataTokens)| |
+
+
+### Parameters
 |   Name| Type|  Description|
 |---|---|---|
 |  hostnames| string[]|Hostnames which should be recognized by application.|
@@ -24,10 +33,6 @@ Contains subdomain extension methods for IRouteBuilder interface.
 |constraints|object|An object that contains constraints for the route. The object's properties represent the names and values of the constraints.|
 |dataTokens|object|An object that contains data tokens for the route. The object's properties represent the names and values of the data tokens.|
 
-### Methods handling routes expecting only virtual path
-|   Name|   Description|
-|---|---|
-|  MapRoute(routeBuilder, hostnames, name, template)| |
 ## Usage
 
 ```csharp
