@@ -50,7 +50,7 @@ public void Configure(IApplicationBuilder app)
             "{controller}/{action}",
             new { controller = "Home", action = "Index" });
 
-        routes.MapSubdomainRoute(
+        routes.MapRoute(
             hostnames,
             "DefaultRoute",
             "{controller}/{action}/{id?}",
