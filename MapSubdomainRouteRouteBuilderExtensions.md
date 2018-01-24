@@ -6,20 +6,20 @@ Contains subdomain extension methods for IRouteBuilder interface.
 ## Methods
 
 ### Methods handling routes with parameter in subdomain
-|   Name|   Description|
-|---|---|
-|  MapSubdomainRoute(hostnames, name, subdomain, template)| |
-|  MapSubdomainRoute(hostnames, name, subdomain, template, defaults)| |
-|  MapSubdomainRoute(hostnames, name, subdomain, template, defaults, object constraints)| |
-|  MapSubdomainRoute(hostnames, name, subdomain, template, defaults, object constraints, object dataTokens)| |
+|   Name|
+|---|
+|  MapSubdomainRoute(hostnames, name, subdomain, template)|
+|  MapSubdomainRoute(hostnames, name, subdomain, template, defaults)|
+|  MapSubdomainRoute(hostnames, name, subdomain, template, defaults, object constraints)|
+|  MapSubdomainRoute(hostnames, name, subdomain, template, defaults, object constraints, object dataTokens)|
 
 ### Methods handling routes expecting only virtual path
-|   Name|   Description|
-|---|---|
-|  MapSubdomainRoute(hostnames, name, template)| |
-|  MapSubdomainRoute(hostnames, name, template, defaults)| |
-|  MapSubdomainRoute(hostnames, name, template, defaults, object constraints)| |
-|  MapSubdomainRoute(hostnames, name, template, defaults, object constraints, object dataTokens)| |
+|   Name|
+|---|
+|  MapSubdomainRoute(hostnames, name, template)|
+|  MapSubdomainRoute(hostnames, name, template, defaults)|
+|  MapSubdomainRoute(hostnames, name, template, defaults, object constraints)|
+|  MapSubdomainRoute(hostnames, name, template, defaults, object constraints, object dataTokens)|
 
 
 ### Parameters
