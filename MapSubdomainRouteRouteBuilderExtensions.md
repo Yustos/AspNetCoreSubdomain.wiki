@@ -36,5 +36,25 @@ Contains subdomain extension methods for IRouteBuilder interface.
 ## Usage
 
 ```csharp
+public void Configure(IApplicationBuilder app)
+{
+    //...
+    app.UseMvc(routes =>
+    {
+        var hostnames = new[] { "localhost:54575" };
 
+        routes.MapSubdomainRoute(
+            hostnames,
+            "TenantInSubdomain",
+            "{tenant}",
+            "{controller}/{action}",
+            new { controller = "Home", action = "Index" });
+
+        routes.MapSubdomainRoute(
+            hostnames,
+            "DefaultRoute",
+            "{controller}/{action}/{id?}",
+            new { controller = "Home", action = "Index" });
+    });
+}
 ```
