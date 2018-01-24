@@ -1,7 +1,7 @@
 ### RoutingServiceCollectionSubdomainExtensions
-**Namespace:** Microsoft.Extensions.DependencyInjection
+**Namespace:** Microsoft.AspNetCore.Builder
 
-Contains methods injecting subdomain dependencies into IServiceCollection
+Contains subdomain extension methods for IRouteBuilder interface.
 
 ## Methods
 
