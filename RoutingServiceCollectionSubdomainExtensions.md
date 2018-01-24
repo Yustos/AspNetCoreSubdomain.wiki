@@ -6,13 +6,7 @@ Contains methods injecting subdomain dependencies into IServiceCollection
 
 |   Name|   Description|
 |---|---|
-|  AddSubdomains(services)| Injects subdomain dependencies into routing middleware|
-
-### Parameters
-
-|   Name| Type|  Description|
-|---|---|---|
-|  services| IServiceCollection| Services to inject to|
+|  AddSubdomains()| Injects subdomain dependencies into routing middleware|
 
 
 ## Usage
