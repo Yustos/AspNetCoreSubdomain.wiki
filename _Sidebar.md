@@ -22,3 +22,7 @@
 
 ## Debugging
 [Debugging subdomains locally](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Debugging-subdomains-locally)
+
+## Reference
+[MapSubdomainRouteRouteBuilderExtensions](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/MapSubdomainRouteRouteBuilderExtensions)
+[RoutingServiceCollectionSubdomainExtensions](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/RoutingServiceCollectionSubdomainExtensions)
