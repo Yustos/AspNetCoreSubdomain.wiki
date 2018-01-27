@@ -25,4 +25,4 @@
 
 ## Documentation
 [Reference](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Reference) <br />
-[Running samples](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Running-samples)
+[Running samples project](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Running-samples)
