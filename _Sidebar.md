@@ -24,5 +24,5 @@
 [Debugging subdomains locally](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Debugging-subdomains-locally)
 
 ## Documentation
-[Reference](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Reference)
+[Reference](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Reference) <br />
 [Running samples](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Running-samples)
