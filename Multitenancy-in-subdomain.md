@@ -10,7 +10,7 @@ public void Configure(IApplicationBuilder app)
 
         routes.MapSubdomainRoute(
             hostnames,
-            "UserInSubdomain",
+            "TenantInSubdomain",
             "{tenant}",
             "{controller}/{action}",
             new { controller = "Home", action = "Index" });
