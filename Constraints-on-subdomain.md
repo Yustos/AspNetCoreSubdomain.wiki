@@ -41,4 +41,4 @@ Constraints as an object are also supported. ` new { tenant = new GuidRouteConst
 |double|not allowed|
 |float|not allowed|
 
-If you need 
+More info: [Microsoft's Constraints Page](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/routing?view=aspnetcore-2.1#route-constraint-reference)
