@@ -1,4 +1,3 @@
-# Constraints
 It is possible to make subdomain constrained. <br />
 For example if we want to make guid constraint on subdomain we could do:
 ```csharp
