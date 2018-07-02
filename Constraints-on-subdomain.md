@@ -19,7 +19,7 @@ public void Configure(IApplicationBuilder app)
 }
 ```
 Now tenant can be only guid but you cannot use guid with curly braces since they are not allowed in hostname. <br />
-Constraints as an object are also supported. ` new { tenant = new GuidRouteConstraint()}`
+Constraints as an object are also supported: ` new { tenant = new GuidRouteConstraint()}`.
 ### Supported constraints:
 | Constraint | Comments |
 |---|---|
