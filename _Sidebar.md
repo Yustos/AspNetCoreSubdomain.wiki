@@ -7,6 +7,7 @@
 ## Setup
 [Getting started](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Getting-started)<br />
 [Multitenancy in subdomain](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Multitenancy-in-subdomain)
+[Constraints](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Constraints)
 
 ## Getting values from
 [Controller parameter](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Catching-subdomain-value-in-controller) <br />
