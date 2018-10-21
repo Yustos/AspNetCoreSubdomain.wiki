@@ -39,10 +39,10 @@ Contains subdomain extension methods for IRouteBuilder interface.
 ### Methods handling routes expecting only virtual path
 |   Name|
 |---|
-|  MapSubdomainRoute(hostnames, name, template)|
-|  MapSubdomainRoute(hostnames, name, template, defaults)|
-|  MapSubdomainRoute(hostnames, name, template, defaults, object constraints)|
-|  MapSubdomainRoute(hostnames, name, template, defaults, object constraints, object dataTokens)|
+|  MapRoute(hostnames, name, template)|
+|  MapRoute(hostnames, name, template, defaults)|
+|  MapRoute(hostnames, name, template, defaults, object constraints)|
+|  MapRoute(hostnames, name, template, defaults, object constraints, object dataTokens)|
 
 
 ### Parameters
