@@ -1,4 +1,5 @@
 For samples definitely look at ```Samples``` project. For running it you have to correctly setup some files.
+Also important thing is to **run your IDE as an Administrator**.
 ### C:\Windows\System32\drivers\etc\hosts
 ```
     127.0.0.1   subdomain1.localhost
@@ -15,6 +16,7 @@ For samples definitely look at ```Samples``` project. For running it you have to
 That's only needed if running with Visual Studio.
 Modify section ```<bindings>``` add:
 ```xml
+    <binding protocol="http" bindingInformation="*:54575:staticsubdomain1.localhost" />
     <binding protocol="http" bindingInformation="*:54575:subdomain1.localhost" />
     <binding protocol="http" bindingInformation="*:54575:subdomain2.localhost" />
     <binding protocol="http" bindingInformation="*:54575:subdomain3.localhost" />
