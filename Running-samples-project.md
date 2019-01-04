@@ -17,6 +17,7 @@ That's only needed if running with Visual Studio.
 Modify section ```<bindings>``` add:
 ```xml
     <binding protocol="http" bindingInformation="*:54575:staticsubdomain1.localhost" />
+    <binding protocol="http" bindingInformation="*:54575:staticsubdomain1.localhost" />
     <binding protocol="http" bindingInformation="*:54575:subdomain1.localhost" />
     <binding protocol="http" bindingInformation="*:54575:subdomain2.localhost" />
     <binding protocol="http" bindingInformation="*:54575:subdomain3.localhost" />
