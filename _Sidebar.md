@@ -27,3 +27,4 @@
 ## Documentation
 [Reference](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Reference) <br />
 [Running samples project](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Running-samples-project)
+[Running samples project with Windows authentication](https://github.com/mariuszkerl/AspNetCoreSubdomain/wiki/Running-samples-project-with-win-auth)
